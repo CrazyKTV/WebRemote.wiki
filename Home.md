@@ -2,6 +2,8 @@
 
 ### 已支援功能:
 
+***
+
 [歌曲查詢 (QuerySong)](https://github.com/CrazyKTV/WebRemote/wiki/QuerySong)
 
 [歌手查詢 (QuerySinger)](https://github.com/CrazyKTV/WebRemote/wiki/QuerySinger)
@@ -15,6 +17,8 @@
 最愛歌曲查詢 (FavoriteSong)
 
 點歌 (OrderSong)
+
+##
 
 點歌台操作 (DoCrazyKTV_Action)
 * 刪除待播歌曲 (Delete)
@@ -31,6 +35,8 @@
 * 隱藏點歌台 (HideConsole)
 * 記錄問題歌曲 (SongRecoedList)
 
+##
+
 播放控制 (DoCrazyKTV_Control)
 * 音量切換 (Volume)
 * 靜音 (Mute)
@@ -40,10 +46,21 @@
 * 女調 (WomanVoice)
 * 聲道切換 (Channel)
 
+##
+
 ### 新增功能:
+
+***
+
+點歌台操作 (DoCrazyKTV_Action)
 * 正常播速 (NormalSpeed)
 
+##
+
 ### 已移除功能:
+
+***
+
 * 錄音 (Record)
 * 固定聲道 (Fixed)
 * 顯示時間 (ShowTime)
