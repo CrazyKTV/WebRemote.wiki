@@ -12,7 +12,7 @@
 
 [最愛用戶查詢 (FavoriteUser)](https://github.com/CrazyKTV/WebRemote/wiki/FavoriteUser)
 
-最愛用戶登錄 (FavoriteLogin)
+[最愛用戶登錄 (FavoriteLogin)](https://github.com/CrazyKTV/WebRemote/wiki/FavoriteLogin)
 
 最愛歌曲查詢 (FavoriteSong)
 
