@@ -14,7 +14,7 @@
 
 [最愛用戶登錄 (FavoriteLogin)](https://github.com/CrazyKTV/WebRemote/wiki/FavoriteLogin)
 
-最愛歌曲查詢 (FavoriteSong)
+[最愛歌曲查詢 (FavoriteSong)](https://github.com/CrazyKTV/WebRemote/wiki/FavoriteSong)
 
 點歌 (OrderSong)
 
