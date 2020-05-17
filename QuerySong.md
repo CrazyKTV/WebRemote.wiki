@@ -15,7 +15,7 @@ singer=歌手名稱
 
 words=字數
 
-condition=查詢條件(值須加單引號)
+condition=查詢條件及數值(值須加單引號)
 
 page=頁數
 
