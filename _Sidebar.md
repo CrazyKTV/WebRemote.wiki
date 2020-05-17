@@ -3,3 +3,4 @@
 #### [歌曲查詢 (QuerySong)](QuerySong)
 #### [歌手查詢 (QuerySinger)](QuerySinger)
 #### [待播清單查詢 (ViewSong)](ViewSong)
+#### [最愛用戶查詢 (FavoriteUser)](FavoriteUser)
