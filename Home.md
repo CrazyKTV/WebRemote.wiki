@@ -4,7 +4,7 @@
 
 [歌曲查詢 (QuerySong)](https://github.com/CrazyKTV/WebRemote/wiki/QuerySong)
 
-歌手查詢 (QuerySinger)
+[歌手查詢 (QuerySinger)](https://github.com/CrazyKTV/WebRemote/wiki/QuerySinger)
 
 待播清單查詢 (ViewSong)
 
