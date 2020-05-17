@@ -16,7 +16,7 @@
 
 [最愛歌曲查詢 (FavoriteSong)](https://github.com/CrazyKTV/WebRemote/wiki/FavoriteSong)
 
-點歌 (OrderSong)
+[點歌 (OrderSong)](https://github.com/CrazyKTV/WebRemote/wiki/OrderSong)
 
 ##
 
