@@ -6,7 +6,7 @@
 
 [歌手查詢 (QuerySinger)](https://github.com/CrazyKTV/WebRemote/wiki/QuerySinger)
 
-待播清單查詢 (ViewSong)
+[待播清單查詢 (ViewSong)](https://github.com/CrazyKTV/WebRemote/wiki/ViewSong)
 
 最愛用戶查詢 (FavoriteUser)
 
