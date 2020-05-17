@@ -2,7 +2,7 @@
 
 ### 已支援功能:
 
-歌曲查詢 (QuerySong)
+[歌曲查詢 (QuerySong)](https://github.com/CrazyKTV/WebRemote/wiki/QuerySong)
 
 歌手查詢 (QuerySinger)
 
