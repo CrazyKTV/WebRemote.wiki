@@ -54,3 +54,7 @@ sort=排序條件
 查詢國語五字部:
 
 `https://127.0.0.1:22231/QuerySong?rows=50&condition=Song_WordCount=5&lang=國語&page=1`
+
+查詢國語新進歌曲:
+
+`https://127.0.0.1:22231/QuerySong?rows=50&lang=國語&page=0&sort=Song_CreatDate DESC,Song_WordCount,Song_SongName`
