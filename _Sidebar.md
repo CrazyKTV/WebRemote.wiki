@@ -6,3 +6,4 @@
 #### [最愛用戶查詢 (FavoriteUser)](FavoriteUser)
 #### [最愛用戶登錄 (FavoriteLogin)](FavoriteLogin)
 #### [最愛歌曲查詢 (FavoriteSong)](FavoriteSong)
+#### [點歌 (OrderSong)](OrderSong)
