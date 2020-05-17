@@ -1,1 +1,52 @@
-Welcome to the WebRemote wiki!
+# CrazyKTV 遠端遙控
+
+### 已支援功能:
+
+歌曲查詢 (QuerySong)
+
+歌手查詢 (QuerySinger)
+
+待播清單查詢 (ViewSong)
+
+最愛用戶查詢 (FavoriteUser)
+
+最愛用戶登錄 (FavoriteLogin)
+
+最愛歌曲查詢 (FavoriteSong)
+
+點歌 (OrderSong)
+
+點歌台操作 (DoCrazyKTV_Action)
+* 刪除待播歌曲 (Delete)
+* 切歌 (Cut)
+* 插歌 (Insert)
+* 待播插歌 (InsertV)
+* 重播歌曲 (RsetPlay)
+* 重複播歌 (Replay)
+* 播放/暫停 (PlayPause)
+* 快進 (Forward)
+* 快退 (Back)
+* 結束程式 (Exit)
+* 關機 (Close)
+* 隱藏點歌台 (HideConsole)
+* 記錄問題歌曲 (SongRecoedList)
+
+播放控制 (DoCrazyKTV_Control)
+* 音量切換 (Volume)
+* 靜音 (Mute)
+* 音調切換 (Pitch)
+* 正常音調 (DefaultPitch)
+* 男調 (MaleVoice)
+* 女調 (WomanVoice)
+* 聲道切換 (Channel)
+
+### 新增功能:
+* 正常播速 (NormalSpeed)
+
+### 已移除功能:
+* 錄音 (Record)
+* 固定聲道 (Fixed)
+* 顯示時間 (ShowTime)
+* 聲道修正 (AmendSound)
+* 音量修正 (AmendVolume)
+* 隨機播放待播清單 (RandomSong)
