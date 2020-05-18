@@ -39,7 +39,7 @@
 
 播放控制 (DoCrazyKTV_Control)
 * [音量調整 (Volume)](./Control_Volume)
-* 靜音 (Mute)
+* [靜音切換 (Mute)](./Control_Mute)
 * 音調切換 (Pitch)
 * 正常音調 (DefaultPitch)
 * 男調 (MaleVoice)
