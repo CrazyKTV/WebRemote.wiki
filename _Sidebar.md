@@ -33,3 +33,4 @@
 #### [正常音調 (DefaultPitch)](Control_DefaultPitch)
 #### [男調 (MaleVoice)](Control_MaleVoice)
 #### [女調 (WomanVoice)](Control_WomanVoice)
+#### [聲道切換 (Channel)](Control_Channel)
