@@ -1,4 +1,4 @@
-# Cut (刪除待播歌曲) (DoCrazyKTV_Action)
+# Delete (刪除待播歌曲) (DoCrazyKTV_Action)
 
 
 **服務器位址:**
@@ -9,7 +9,8 @@
 
 **參數:**
 
-state=Cut
+state=Delete
+value=歌曲編號
 
 ##
 
@@ -33,6 +34,6 @@ state=Cut
 
 **執行範例:**
 
-執行切歌:
+執行刪除歌曲編號為 200003 的待播歌曲:
 
-`http://127.0.0.1:22231/DoCrazyKTV_Action?state=Cut`
+`http://127.0.0.1:22231/DoCrazyKTV_Action?state=Delete&value=200003`
