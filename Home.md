@@ -25,7 +25,7 @@
 * [切歌 (Cut)](./Action_Cut)
 * [插歌 (Insert)](./Action_Insert)
 * [待播插歌 (InsertV)](./Action_Insert)
-* 重播歌曲 (RsetPlay)
+* [重播歌曲 (RsetPlay)](./Action_RsetPlay)
 * 重複播歌 (Replay)
 * 播放/暫停 (PlayPause)
 * 快進 (Forward)
