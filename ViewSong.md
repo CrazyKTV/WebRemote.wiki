@@ -23,7 +23,21 @@ rows=項目數量
 
 **返回資料:**
 
-`"Song_Id", "Song_SongName", "Song_Singer", "Song_Lang", "Song_PrimaryKey"`
+```
+[
+  {
+    "Song_Id": "value",
+
+    "Song_Lang": "value",
+
+    "Song_Singer": "value",
+
+    "Song_SongName": "value",
+
+    "Song_PrimaryKey": "value"
+  }
+]
+```
 
 ##
 
