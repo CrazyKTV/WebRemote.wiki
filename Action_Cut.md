@@ -1,4 +1,4 @@
-# Cut (刪除待播歌曲) (DoCrazyKTV_Action)
+# Cut (切歌) (DoCrazyKTV_Action)
 
 
 **服務器位址:**
