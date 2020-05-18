@@ -22,7 +22,7 @@
 
 點歌台操作 (DoCrazyKTV_Action)
 * 刪除待播歌曲 (Delete)
-* 切歌 (Cut)
+* [切歌 (Cut)](https://github.com/CrazyKTV/WebRemote/wiki/Action_Cut)
 * 插歌 (Insert)
 * 待播插歌 (InsertV)
 * 重播歌曲 (RsetPlay)
