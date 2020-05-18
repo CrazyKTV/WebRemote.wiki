@@ -1,4 +1,4 @@
-# Mute (靜音) (DoCrazyKTV_Control)
+# Mute (靜音切換) (DoCrazyKTV_Control)
 
 
 **服務器位址:**
@@ -33,6 +33,6 @@ state=Mute
 
 **執行範例:**
 
-執行靜音:
+執行靜音切換:
 
 `http://127.0.0.1:22231/DoCrazyKTV_Control?state=Mute`
