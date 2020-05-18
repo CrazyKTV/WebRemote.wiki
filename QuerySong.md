@@ -33,7 +33,31 @@ sort=排序條件
 
 **返回資料:**
 
-`"Song_Id", "Song_SongName", "Song_Singer", "Song_WordCount", "Song_Lang", "Song_PlayCount", "Song_CreatDate", "Song_SingerType", "Song_SongType", "Song_SongStroke"`
+```
+[{
+
+    "Song_CreatDate": "value",
+
+    "Song_Id": "value",
+
+    "Song_Lang": "value",
+
+    "Song_PlayCount": value,
+
+    "Song_Singer": "value",
+
+    "Song_SingerType": value,
+
+    "Song_SongName": "value",
+
+    "Song_SongStroke": value,
+
+    "Song_SongType": "value",
+
+    "Song_WordCount": value
+
+}]
+```
 
 ##
 
