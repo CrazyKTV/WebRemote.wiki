@@ -27,7 +27,17 @@ sort=排序條件
 
 **返回資料:**
 
-`"Singer_Name", "Singer_Type", "Singer_Strokes"`
+```
+[
+  {
+    "Singer_Name": "value",
+
+    "Singer_Strokes": value,
+
+    "Singer_Type": "value"
+  }
+]
+```
 
 ##
 
