@@ -32,7 +32,7 @@
 * [快退 (Back)](./Action_Back)
 * [結束程式 (Exit)](./Action_Exit)
 * [關機 (Close)](./Action_Close)
-* 隱藏點歌台 (HideConsole)
+* [隱藏/顯示點歌台 (HideConsole)](./Action_HideConsole)
 * 記錄問題歌曲 (SongRecoedList)
 
 ##
