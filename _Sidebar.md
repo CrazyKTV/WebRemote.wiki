@@ -10,4 +10,5 @@
 
 ## 點歌台操作
 
+#### [Delete (刪除待播歌曲)](Action_Delete)
 #### [切歌 (Cut)](Action_Cut)
