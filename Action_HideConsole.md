@@ -1,4 +1,4 @@
-# HideConsole (隱藏點歌台) (DoCrazyKTV_Action)
+# HideConsole (隱藏/顯示點歌台) (DoCrazyKTV_Action)
 
 
 **服務器位址:**
@@ -33,6 +33,6 @@ state=HideConsole
 
 **執行範例:**
 
-執行隱藏點歌台:
+執行隱藏/顯示點歌台:
 
 `http://127.0.0.1:22231/DoCrazyKTV_Action?state=HideConsole`
