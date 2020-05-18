@@ -30,7 +30,7 @@
 * [播放/暫停 (PlayPause)](./Action_PlayPause)
 * [快進 (Forward)](./Action_Forward)
 * [快退 (Back)](./Action_Back)
-* 結束程式 (Exit)
+* [結束程式 (Exit)](./Action_Exit)
 * 關機 (Close)
 * 隱藏點歌台 (HideConsole)
 * 記錄問題歌曲 (SongRecoedList)
