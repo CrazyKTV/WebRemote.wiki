@@ -21,7 +21,7 @@
 ##
 
 點歌台操作 (DoCrazyKTV_Action)
-* 刪除待播歌曲 (Delete)
+* [刪除待播歌曲 (Delete)](https://github.com/CrazyKTV/WebRemote/wiki/Action_Delete)
 * [切歌 (Cut)](https://github.com/CrazyKTV/WebRemote/wiki/Action_Cut)
 * 插歌 (Insert)
 * 待播插歌 (InsertV)
