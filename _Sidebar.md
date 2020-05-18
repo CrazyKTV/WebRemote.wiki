@@ -25,3 +25,6 @@
 #### [隱藏/顯示點歌台 (HideConsole)](Action_HideConsole)
 #### [記錄問題歌曲 (SongRecoedList)](Action_SongRecoedList)
 
+## 播放控制
+
+#### [音量切換 (Volume)](Control_Volume)
