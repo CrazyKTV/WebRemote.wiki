@@ -23,7 +23,15 @@ rows=項目數量
 
 **返回資料:**
 
-`"User_Id", "User_Name"`
+```
+[
+  {
+    "User_Id": "value",
+
+    "User_Name": "value"
+  }
+]
+```
 
 ##
 
