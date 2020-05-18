@@ -21,4 +21,5 @@
 #### [快退 (Back)](Action_Back)
 #### [正常播速 (NormalSpeed)](Action_NormalSpeed)
 #### [結束程式 (Exit)](Action_Exit)
+#### [關機 (Close)](Action_Close)
 
