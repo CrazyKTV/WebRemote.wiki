@@ -8,6 +8,6 @@
 #### [最愛歌曲查詢 (FavoriteSong)](FavoriteSong)
 #### [點歌 (OrderSong)](OrderSong)
 
-## 點歌台操作 (DoCrazyKTV_Action)
+## 點歌台操作
 
 #### [切歌 (Cut)](Action_Cut)
