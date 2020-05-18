@@ -14,3 +14,4 @@
 #### [切歌 (Cut)](Action_Cut)
 #### [插歌 (Insert)](Action_Insert)
 #### [待播插歌 (InsertV)](Action_InsertV)
+#### [重播歌曲 (RsetPlay)](Action_RsetPlay)
