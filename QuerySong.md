@@ -34,8 +34,8 @@ sort=排序條件
 **返回資料:**
 
 ```
-[{
-
+[
+  {
     "Song_CreatDate": "value",
 
     "Song_Id": "value",
@@ -55,8 +55,8 @@ sort=排序條件
     "Song_SongType": "value",
 
     "Song_WordCount": value
-
-}]
+  }
+]
 ```
 
 ##
