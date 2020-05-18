@@ -4,26 +4,26 @@
 
 ***
 
-[歌曲查詢 (QuerySong)](https://github.com/CrazyKTV/WebRemote/wiki/QuerySong)
+[歌曲查詢 (QuerySong)](../QuerySong)
 
-[歌手查詢 (QuerySinger)](https://github.com/CrazyKTV/WebRemote/wiki/QuerySinger)
+[歌手查詢 (QuerySinger)](../QuerySinger)
 
-[待播清單查詢 (ViewSong)](https://github.com/CrazyKTV/WebRemote/wiki/ViewSong)
+[待播清單查詢 (ViewSong)](../ViewSong)
 
-[最愛用戶查詢 (FavoriteUser)](https://github.com/CrazyKTV/WebRemote/wiki/FavoriteUser)
+[最愛用戶查詢 (FavoriteUser)](../FavoriteUser)
 
-[最愛用戶登錄 (FavoriteLogin)](https://github.com/CrazyKTV/WebRemote/wiki/FavoriteLogin)
+[最愛用戶登錄 (FavoriteLogin)](../FavoriteLogin)
 
-[最愛歌曲查詢 (FavoriteSong)](https://github.com/CrazyKTV/WebRemote/wiki/FavoriteSong)
+[最愛歌曲查詢 (FavoriteSong)](../FavoriteSong)
 
-[點歌 (OrderSong)](https://github.com/CrazyKTV/WebRemote/wiki/OrderSong)
+[點歌 (OrderSong)](../OrderSong)
 
 ##
 
 點歌台操作 (DoCrazyKTV_Action)
-* [刪除待播歌曲 (Delete)](https://github.com/CrazyKTV/WebRemote/wiki/Action_Delete)
-* [切歌 (Cut)](https://github.com/CrazyKTV/WebRemote/wiki/Action_Cut)
-* [插歌 (Insert)](https://github.com/CrazyKTV/WebRemote/wiki/Action_Insert)
+* [刪除待播歌曲 (Delete)](../Action_Delete)
+* [切歌 (Cut)](../Action_Cut)
+* [插歌 (Insert)](../Action_Insert)
 * 待播插歌 (InsertV)
 * 重播歌曲 (RsetPlay)
 * 重複播歌 (Replay)
