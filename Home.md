@@ -28,7 +28,7 @@
 * [重播歌曲 (RsetPlay)](./Action_RsetPlay)
 * [重複播放 (Replay)](./Action_Replay)
 * [播放/暫停 (PlayPause)](./Action_PlayPause)
-* 快進 (Forward)
+* [快進 (Forward)](./Action_Forward)
 * 快退 (Back)
 * 結束程式 (Exit)
 * 關機 (Close)
