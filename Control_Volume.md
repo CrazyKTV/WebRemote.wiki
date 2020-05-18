@@ -37,8 +37,8 @@ value=1 or -1 (1 為增加音量, -1 為降低音量)
 
 執行增加音量:
 
-`DoCrazyKTV_Control?value=1&state=Volume`
+`http://127.0.0.1:22231/DoCrazyKTV_Control?value=1&state=Volume`
 
 執行降低音量:
 
-`DoCrazyKTV_Control?value=-1&state=Volume`
+`http://127.0.0.1:22231/DoCrazyKTV_Control?value=-1&state=Volume`
