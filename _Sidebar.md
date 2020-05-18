@@ -27,4 +27,4 @@
 
 ## 播放控制
 
-#### [音量切換 (Volume)](Control_Volume)
+#### [音量調整 (Volume)](Control_Volume)
