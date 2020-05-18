@@ -4,26 +4,26 @@
 
 ***
 
-[歌曲查詢 (QuerySong)](../QuerySong)
+[歌曲查詢 (QuerySong)](../wiki/QuerySong)
 
-[歌手查詢 (QuerySinger)](../QuerySinger)
+[歌手查詢 (QuerySinger)](../wiki/QuerySinger)
 
-[待播清單查詢 (ViewSong)](../ViewSong)
+[待播清單查詢 (ViewSong)](../wiki/ViewSong)
 
-[最愛用戶查詢 (FavoriteUser)](../FavoriteUser)
+[最愛用戶查詢 (FavoriteUser)](../wiki/FavoriteUser)
 
-[最愛用戶登錄 (FavoriteLogin)](../FavoriteLogin)
+[最愛用戶登錄 (FavoriteLogin)](../wiki/FavoriteLogin)
 
-[最愛歌曲查詢 (FavoriteSong)](../FavoriteSong)
+[最愛歌曲查詢 (FavoriteSong)](../wiki/FavoriteSong)
 
-[點歌 (OrderSong)](../OrderSong)
+[點歌 (OrderSong)](../wiki/OrderSong)
 
 ##
 
 點歌台操作 (DoCrazyKTV_Action)
-* [刪除待播歌曲 (Delete)](../Action_Delete)
-* [切歌 (Cut)](../Action_Cut)
-* [插歌 (Insert)](../Action_Insert)
+* [刪除待播歌曲 (Delete)](../wiki/Action_Delete)
+* [切歌 (Cut)](../wiki/Action_Cut)
+* [插歌 (Insert)](../wiki/Action_Insert)
 * 待播插歌 (InsertV)
 * 重播歌曲 (RsetPlay)
 * 重複播歌 (Replay)
