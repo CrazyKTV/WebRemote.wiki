@@ -12,3 +12,4 @@
 
 #### [刪除待播歌曲 (Delete)](Action_Delete)
 #### [切歌 (Cut)](Action_Cut)
+#### [插歌 (Insert)](Action_Insert)
