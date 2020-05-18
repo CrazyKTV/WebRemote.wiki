@@ -38,7 +38,7 @@
 ##
 
 播放控制 (DoCrazyKTV_Control)
-* 音量切換 (Volume)
+* [音量調整 (Volume)](./Control_Volume)
 * 靜音 (Mute)
 * 音調切換 (Pitch)
 * 正常音調 (DefaultPitch)
