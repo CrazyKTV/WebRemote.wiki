@@ -42,9 +42,9 @@
 * [靜音切換 (Mute)](./Control_Mute)
 * [音調調整 (Pitch)](./Control_Pitch)
 * [正常音調 (DefaultPitch)](./Control_DefaultPitch)
-* 男調 (MaleVoice)
-* 女調 (WomanVoice)
-* 聲道切換 (Channel)
+* [男調 (MaleVoice)](./Control_MaleVoice)
+* [女調 (WomanVoice)](./Control_WomanVoice)
+* [聲道切換 (Channel)](./Control_Channel)
 
 ##
 
