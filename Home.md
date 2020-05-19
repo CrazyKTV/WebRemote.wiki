@@ -16,6 +16,8 @@
 
 [最愛歌曲查詢 (FavoriteSong)](./FavoriteSong)
 
+[新增最愛歌曲 (AddFavoriteSong)](./AddFavoriteSong) _(2020/05/19 新增功能)_
+
 [點歌 (OrderSong)](./OrderSong)
 
 ##
@@ -30,10 +32,11 @@
 * [播放/暫停 (PlayPause)](./Action_PlayPause)
 * [快進 (Forward)](./Action_Forward)
 * [快退 (Back)](./Action_Back)
+* [正常播速 (NormalSpeed)](./Action_NormalSpeed) _(2020/05/17 新增功能)_
 * [結束程式 (Exit)](./Action_Exit)
 * [關機 (Close)](./Action_Close)
 * [隱藏/顯示點歌台 (HideConsole)](./Action_HideConsole)
-* [記錄問題歌曲 (SongRecoedList)](./Action_SongRecoedList)
+* [記錄問題歌曲 (SongRecoedList)](./Action_SongRecoedList) _(2020/05/19 變更功能)_
 
 ##
 
@@ -45,17 +48,6 @@
 * [男調 (MaleVoice)](./Control_MaleVoice)
 * [女調 (WomanVoice)](./Control_WomanVoice)
 * [聲道切換 (Channel)](./Control_Channel)
-
-##
-
-### 新增功能:
-
-***
-
-[新增最愛歌曲 (AddFavoriteSong)](./AddFavoriteSong)
-
-點歌台操作 (DoCrazyKTV_Action)
-* [正常播速 (NormalSpeed)](./Action_NormalSpeed)
 
 ##
 
