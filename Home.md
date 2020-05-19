@@ -52,6 +52,8 @@
 
 ***
 
+[新增最愛歌曲 (AddFavoriteSong)](./AddFavoriteSong)
+
 點歌台操作 (DoCrazyKTV_Action)
 * [正常播速 (NormalSpeed)](./Action_NormalSpeed)
 
