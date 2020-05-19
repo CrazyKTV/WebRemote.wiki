@@ -11,6 +11,8 @@
 
 state=SongRecoedList
 
+value=問題描述 (無此參數時則為空白)
+
 ##
 
 **返回類型:**
@@ -36,3 +38,8 @@ state=SongRecoedList
 執行記錄問題歌曲:
 
 `http://127.0.0.1:22231/DoCrazyKTV_Action?state=SongRecoedList`
+
+
+執行記錄問題歌曲並附加描述:
+
+`http://127.0.0.1:22231/DoCrazyKTV_Action?state=SongRecoedList&value=檔案損壞`
