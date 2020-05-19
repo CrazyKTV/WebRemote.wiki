@@ -46,5 +46,3 @@ value=歌曲編號 (無此參數時則為現正播放歌曲)
 `http://127.0.0.1:22231/FavoriteLogin?user=0001`
 
 `http://127.0.0.1:22231/AddFavoriteSong?user=0001`
-
-`http://127.0.0.1:22231/FavoriteSong?rows=50&user=0001&page=0`
