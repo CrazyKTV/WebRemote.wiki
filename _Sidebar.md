@@ -8,7 +8,7 @@
 #### [最愛歌曲查詢 (FavoriteSong)](FavoriteSong)
 #### [新增最愛歌曲 (AddFavoriteSong)](AddFavoriteSong)
 #### [點歌 (OrderSong)](OrderSong)
-#### [查詢點歌台狀態 (QueryPlayerState)](QueryPlayerState)
+#### [查詢點歌狀態 (QueryPlayerState)](QueryPlayerState)
 
 ## 點歌台操作
 
