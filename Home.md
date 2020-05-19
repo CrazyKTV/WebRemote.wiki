@@ -20,6 +20,8 @@
 
 [點歌 (OrderSong)](./OrderSong)
 
+[查詢點歌狀態 (QueryPlayerState)](./QueryPlayerState) _(2020/05/19 新增功能)_
+
 ##
 
 點歌台操作 (DoCrazyKTV_Action)
