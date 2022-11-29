@@ -34,6 +34,8 @@ rows=項目數量
 
     "Song_SongName": "value",
 
+    "Song_WordCount": "value",
+
     "Song_PrimaryKey": "value"
   }
 ]
