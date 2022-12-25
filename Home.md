@@ -25,10 +25,10 @@
 ##
 
 點歌台操作 (DoCrazyKTV_Action)
-* [刪除待播歌曲 (Delete)](./Action_Delete)
+* [刪除待播歌曲 (Delete)](./Action_Delete) _(2022/12/25 變更功能)_
 * [切歌 (Cut)](./Action_Cut)
 * [插歌 (Insert)](./Action_Insert)
-* [待播插歌 (InsertV)](./Action_Insert)
+* [待播插歌 (InsertV)](./Action_Insert) _(2022/12/25 變更功能)_
 * [重播歌曲 (RsetPlay)](./Action_RsetPlay)
 * [重複播放 (Replay)](./Action_Replay)
 * [播放/暫停 (PlayPause)](./Action_PlayPause)
