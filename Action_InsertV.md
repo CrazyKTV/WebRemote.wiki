@@ -11,7 +11,7 @@
 
 state=InsertV
 
-value=歌曲編號
+value=Song_PrimaryKey
 
 ##
 
