@@ -36,8 +36,7 @@ sort=排序條件
 
     "Singer_Type": "value",
 
-    "Singer_Image": "value",
-
+    "Singer_Image": "value"
   }
 ]
 ```
