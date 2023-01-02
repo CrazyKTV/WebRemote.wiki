@@ -34,7 +34,10 @@ sort=排序條件
 
     "Singer_Strokes": value,
 
-    "Singer_Type": "value"
+    "Singer_Type": "value",
+
+    "Singer_Image": "value",
+
   }
 ]
 ```
