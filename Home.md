@@ -6,7 +6,7 @@
 
 [歌曲查詢 (QuerySong)](./QuerySong)
 
-[歌手查詢 (QuerySinger)](./QuerySinger)
+[歌手查詢 (QuerySinger)](./QuerySinger) _(2023/01/02 變更功能)_
 
 [待播清單查詢 (ViewSong)](./ViewSong)
 
