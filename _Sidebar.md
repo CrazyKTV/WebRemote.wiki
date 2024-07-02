@@ -9,6 +9,7 @@
 #### [新增最愛歌曲 (AddFavoriteSong)](AddFavoriteSong)
 #### [點歌 (OrderSong)](OrderSong)
 #### [查詢點歌狀態 (QueryPlayerState)](QueryPlayerState)
+#### [查詢圖庫檔案服務器 Port (QueryImageServerPort)](QueryImageServerPort)
 
 ## 點歌台操作
 
