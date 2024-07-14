@@ -22,7 +22,7 @@
 
 [查詢點歌狀態 (QueryPlayerState)](./QueryPlayerState) _(2020/05/19 新增功能)_
 
-[查詢圖庫檔案服務器 Port (QueryImageServerPort)](./QueryImageServerPort) _(2024/07/03 新增功能)_
+[查詢服務器資訊 (QueryHostServerInfo)](./QueryHostServerInfo) _(2024/07/14 新增功能)_
 
 ##
 
