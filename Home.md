@@ -51,6 +51,7 @@
 * [男調 (MaleVoice)](./Control_MaleVoice)
 * [女調 (WomanVoice)](./Control_WomanVoice)
 * [聲道切換 (Channel)](./Control_Channel)
+* [固定聲道 (Fixed)](./Control_Fixed)
 
 ##
 
@@ -59,7 +60,6 @@
 ***
 
 * 錄音 (Record)
-* 固定聲道 (Fixed)
 * 顯示時間 (ShowTime)
 * 聲道修正 (AmendSound)
 * 音量修正 (AmendVolume)
